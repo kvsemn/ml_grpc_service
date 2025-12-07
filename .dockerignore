@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.env
+*.pkl
+*.pt
+*.pth
+.DS_Store
+.git/
+*.log
